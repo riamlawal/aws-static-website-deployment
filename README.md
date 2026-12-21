@@ -14,7 +14,7 @@ The goal was to understand cloud storage, static website hosting, bucket permiss
 - Configure static website hosting.
 - Understand S3 bucket permissions.
 - Configure a bucket policy.
-- Test website accessibility.
+- Test website accessibilities.
 - Understand public access and cloud security risks.
 
 ## AWS Services and Technologies Used
