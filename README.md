@@ -119,3 +119,28 @@ Deployment configuration completed. Final website accessibility testing is pendi
 - Enable HTTPS.
 - Improve website content and design.
 - Document additional AWS security projects.
+
+
+
+## Project Screenshots
+
+### Step 1: Amazon S3 Bucket
+
+![S3 Bucket](screenshot/01-s3-bucket.png)
+
+### Step 2: Static Website Hosting
+
+![Static Website](screenshot/02-static-website.png)
+
+### Step 3: Bucket Policy Configuration
+
+![Bucket Policy](screenshot/03-bucket-policy.png)
+
+### Step 4: Live Website
+
+![Live Website](screenshot/04-live-website.png)
+
+![Live Website](screenshot/05-live-website.png)
+
+![Live Website](screenshot/06-live-website.png)
+
